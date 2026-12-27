@@ -10,7 +10,7 @@ The project explores how IoT technology can support the monitoring of conditions
 
 ## System Architecture
 
-![System Architecture](Images/system-architecture.png)
+![System Architecture](Images/IoT Landslide Warning System Architecture.png)
 
 ## Objectives
 
