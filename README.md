@@ -8,6 +8,10 @@ The system collects sensor readings, communicates data through Wi-Fi and display
 
 The project explores how IoT technology can support the monitoring of conditions associated with slope instability.
 
+## System Architecture
+
+![System Architecture](Images/system-architecture.png)
+
 ## Objectives
 
 - Monitor soil moisture conditions.
