@@ -1,138 +1,92 @@
-**IoT-Based Landslide Early Warning and Alerting System**
+# IoT-Based Landslide Early Warning and Alerting System
 
-
-
-**Project Overview**
-
-
+## Project Overview
 
 This project is an IoT-based prototype designed to monitor environmental and ground-related conditions using an ESP8266 NodeMCU and multiple sensors.
 
+The system collects sensor readings, communicates data through Wi-Fi and displays monitoring information using the Blynk IoT platform.
 
+The project explores how IoT technology can support the monitoring of conditions associated with slope instability.
 
-The system collects sensor readings, communicates data through Wi-Fi and displays monitoring information using the Blynk IoT platform. A buzzer provides a local alert when the configured warning condition is detected.
+## Objectives
 
+- Monitor soil moisture conditions.
+- Detect rainfall using a rain sensor.
+- Monitor changes in slope inclination using a tilt sensor.
+- Detect vibrations using a vibration sensor.
+- Display sensor readings through the Blynk IoT platform.
+- Generate a warning based on configured sensor conditions.
 
+## Hardware Components
 
-**Objectives**
+- ESP8266 NodeMCU
+- Soil moisture sensor
+- Rain detection sensor
+- Tilt sensor
+- Vibration sensor
+- Weight/load sensor (part of the original prototype)
+- HX711 load-cell amplifier
+- LEDs associated with the load-sensor setup
+- Breadboard and jumper wires
+- Power supply
 
+## Technologies Used
 
+- Arduino IDE
+- Embedded C/C++
+- ESP8266 Wi-Fi
+- Blynk IoT Platform
 
-\- Monitor soil moisture conditions.
+## Working Principle
 
-\- Detect rainfall using a rain sensor.
+The NodeMCU reads data from connected sensors and sends monitoring information to the Blynk platform through Wi-Fi.
 
-\- Monitor tilt and vibration.
+The reconstructed monitoring code checks the digital outputs of the soil moisture, rain, tilt and vibration sensors. It also reads the analog soil moisture value.
 
-\- Display sensor readings through Blynk.
+The improved implementation counts the number of sensors indicating danger. When at least two digital sensor danger conditions are detected, the system generates a warning status and sends the information to Blynk.
 
-\- Provide a local buzzer alert.
+## Source Code
 
+This repository contains two software versions:
 
+- **Reconstructed Version:** Recreated based on the available project information because the original source code was unavailable.
+- **Improved Version:** Includes configurable warning logic, periodic sensor monitoring and Wi-Fi/Blynk reconnection handling.
 
-**Hardware Components**
+The improved code has successfully compiled in Arduino IDE but has not been tested on the original physical hardware.
 
+## Project Photographs
 
+Original photographs of the physical prototype are available in the [`Images`](Images/) folder.
 
-\- ESP8266 NodeMCU
+## Limitations
 
-\- Soil moisture sensor
+- The reconstructed source code has not been tested on the original hardware.
+- Sensor polarity and calibration require verification.
+- The warning logic requires practical validation.
+- The current warning threshold is a demonstration rule, not a scientifically validated landslide prediction method.
+- This prototype is not a certified landslide prediction or public safety warning system.
 
-\- Rain detection sensor
+## Future Improvements
 
-\- Tilt sensor
+- Improve sensor calibration and warning logic.
+- Add reliable connection monitoring.
+- Improve device security and communication.
+- Implement data logging and historical analysis.
+- Perform field testing and evaluate warning reliability.
 
-\- Vibration sensor
+## Project Status
 
-\- Weight/load sensor (part of the original prototype)
+Original physical prototype photographs are available. The software is reconstructed and improved based on the project's architecture. Compilation has been completed, but physical hardware testing remains pending.
 
-\- Buzzer
+## Repository Structure
 
-\- LEDs
-
-\- Breadboard and jumper wires
-
-
-
-**Technologies Used**
-
-
-
-\- Arduino IDE
-
-\- Embedded C/C++
-
-\- ESP8266 Wi-Fi
-
-\- Blynk IoT Platform
-
-
-
-# Working Principle
-
-
-
-The NodeMCU reads data from connected sensors and sends the readings to the Blynk platform through Wi-Fi.
-
-
-
-The reconstructed monitoring code checks the digital outputs of the soil moisture, rain, tilt and vibration sensors. When the configured warning condition is satisfied, the buzzer is activated and the warning status is sent to Blynk.
-
-
-
-**Source Code**
-
-
-
-The repository contains a reconstructed and improved ESP8266 monitoring program.
-
-
-
-The code has not been verified on the original physical hardware.
-
-
-
-**Project Photographs**
-
-
-
-Original photographs of the physical prototype are available in the `Images` folder.
-
-
-
-**Limitations**
-
-
-
-\- The reconstructed source code has not been tested on the original hardware.
-
-\- Sensor polarity and calibration require verification.
-
-\- The warning logic requires practical validation.
-
-\- This prototype is not a certified landslide prediction or public safety warning system.
-
-
-
-**Future Improvements**
-
-
-
-\- Improve sensor calibration and warning logic.
-
-\- Add reliable connection monitoring.
-
-\- Improve device security and communication.
-
-\- Perform field testing and evaluate warning reliability.
-
-
-
-**Project Status**
-
-
-
-Physical prototype photographs are available. The current software is a reconstructed version based on the project's architecture.
-
-
-
+```text
+iot-landslide-early-warning-system/
+├── Images/
+├── Source-code/
+│   ├── Reconstructed-version/
+│   └── Improved-version/
+├── Documentation/
+│   └── Project-Report.md
+└── README.md
+```
